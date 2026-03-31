@@ -8,11 +8,6 @@ A browser-based photo album creator with 10 design themes, 12 page layouts, and 
 1. Open `index.html` in any modern browser (Chrome, Edge, Firefox, Safari)
 2. That's it — no server, no installation, no dependencies
 
-### Deploy to Netlify
-1. Go to [app.netlify.com/drop](https://app.netlify.com/drop)
-2. Drag the `echoes` folder onto the page
-3. Site is live in ~10 seconds
-
 ## Features
 
 - **10 Design Themes** — Classic, Modern, Vintage, Scrapbook, Dark Moody, Botanical, Polaroid Retro, Japandi, Coastal, Noir & Gold
