@@ -1,0 +1,28 @@
+Echoes v0.9b — Photo Album Creator
+Copyright © 2025. All rights reserved.
+
+TERMS OF USE
+
+1. PERMITTED USE
+   This software is provided for personal, non-commercial use only.
+   You may use it to create photo albums for yourself, family, and friends.
+
+2. RESTRICTIONS
+   You may NOT:
+   - Redistribute, sell, sublicense, or share the source code
+   - Modify the source code for redistribution
+   - Remove or alter copyright notices, watermarks, or branding
+   - Use this software as part of a commercial product or service
+   - Host this software publicly without written permission
+
+3. THIRD-PARTY COMPONENTS
+   This software includes the following open-source components:
+   - jsPDF 2.5.1 (MIT License) — https://github.com/parallax/jsPDF
+   - Google Fonts (SIL Open Font License) — https://fonts.google.com/
+
+4. DISCLAIMER
+   This software is provided "as is" without warranty of any kind.
+   The author is not liable for any damages arising from its use.
+
+5. CONTACT
+   For licensing enquiries, please contact the copyright holder.
